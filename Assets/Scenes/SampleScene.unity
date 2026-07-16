@@ -130,6 +130,10 @@ GameObject:
   - component: {fileID: 142149577}
   - component: {fileID: 142149579}
   - component: {fileID: 142149578}
+  - component: {fileID: 142149583}
+  - component: {fileID: 142149582}
+  - component: {fileID: 142149581}
+  - component: {fileID: 142149584}
   m_Layer: 5
   m_Name: Panel
   m_TagString: Untagged
@@ -195,6 +199,60 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 142149576}
   m_CullTransparentMesh: 1
+--- !u!114 &142149581
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 142149576}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f8d544fab004da04ba2115abff729b5a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Assets.Scripts.TimerComposer
+  _inputReader: {fileID: 142149584}
+  _counter: {fileID: 142149583}
+  _counterView: {fileID: 142149582}
+--- !u!114 &142149582
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 142149576}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7aadc9536ba3fdd4791b1e8ad06d3864, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Assets.Scripts.TextCounterView
+  _text: {fileID: 1015331697}
+--- !u!114 &142149583
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 142149576}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9a91c545c23d27b4c9b24f9882e572cd, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Assets.Scripts.Counter
+  _interval: 0.5
+--- !u!114 &142149584
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 142149576}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 077dfcf79fbd860409dd79fd95b1984c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Assets.Scripts.UIButtonInputReader
+  _button: {fileID: 282466676}
 --- !u!1 &282466674
 GameObject:
   m_ObjectHideFlags: 0
@@ -207,9 +265,7 @@ GameObject:
   - component: {fileID: 282466678}
   - component: {fileID: 282466677}
   - component: {fileID: 282466676}
-  - component: {fileID: 282466680}
   - component: {fileID: 282466679}
-  - component: {fileID: 282466682}
   m_Layer: 5
   m_Name: Timer
   m_TagString: Untagged
@@ -341,36 +397,6 @@ Animator:
   m_AllowConstantClipSamplingOptimization: 1
   m_KeepAnimatorStateOnDisable: 0
   m_WriteDefaultValuesOnDisable: 0
---- !u!114 &282466680
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 282466674}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 896a249e13bccf0408aa186396878637, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Timer
-  _textTimer: {fileID: 1015331697}
-  _timerButton: {fileID: 282466676}
-  _interval: 0.5
---- !u!114 &282466682
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 282466674}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 896a249e13bccf0408aa186396878637, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Timer
-  _textTimer: {fileID: 0}
-  _timerButton: {fileID: 0}
-  _interval: 0.5
 --- !u!1 &519420028
 GameObject:
   m_ObjectHideFlags: 0

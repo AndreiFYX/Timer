@@ -49,7 +49,7 @@ namespace Assets.Scripts
                 return;
 
             _isRunning = true;
-            _routine = StartCoroutine(CountRoutine());
+            _routine = StartCoroutine(CountLoop());
         }
 
         private void Pause()
@@ -62,7 +62,7 @@ namespace Assets.Scripts
             _isRunning= false;
         }
     
-        private IEnumerator CountRoutine()
+        private IEnumerator CountLoop()
         {
             while (true)
             {
